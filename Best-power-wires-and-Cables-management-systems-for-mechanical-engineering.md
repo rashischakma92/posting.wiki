@@ -1,12 +1,19 @@
 In modern machines implies high requirements on the **[power wires](https://www.netfloorusa.com/)** and cables systems used. As a comprehensive provider of special wire and complete cable system solutions, we offer flexible and customer-specific solutions in the following areas of application:
 
 •	food processing and packaging machines
+
 •	machine tools
+
 •	printing machines
+
 •	production systems
+
 •	specialized machinery
+
 •	assembly of conveyor equipment
+
 •	and handling systems
+
 
 ![DATA + POWER MANAGEMENT BOXES  ALL INSIDE A 2 INCH RAISED ACCESS FLOOR](https://www.netfloorusa.com/sites/default/files/Netfloor%20USA%20Retail%20Shop%20Access%20Floor%20Wide%20Cutoff%2030.jpg)
 
