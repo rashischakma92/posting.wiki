@@ -1,5 +1,4 @@
-![Grey's Anatomy](https://www.google.com/imgres?imgurl=https%3A%2F%2Fredeocitocina.files.wordpress.com%2F2018%2F01%2Fhowwouldyouleave-greysanatomy-e1514991467204.jpg%3Fw%3D600%26h%3D312%26crop%3D1&imgrefurl=https%3A%2F%2Fredeocitocina.com%2Ftag%2Fcesarea%2F&docid=PBZLVIMZKuXfvM&tbnid=uYtGD6IVnU3B3M%3A&vet=10ahUKEwjgst-1w6nbAhWNbX0KHefpB7oQMwgzKAQwBA..i&w=600&h=312&bih=675&biw=1366&q=gray%20anatomy&ved=0ahUKEwjgst-1w6nbAhWNbX0KHefpB7oQMwgzKAQwBA&iact=mrc&uact=8)
-
+![Grey's Anatomy](https://redeocitocina.files.wordpress.com/2018/01/howwouldyouleave-greysanatomy-e1514991467204.jpg?w=600&h=312&crop=1)
 
 Since George Clooney reached stardom with his portrayal of Dr. Doug Ross in ER, medicine has taken a special role in film and television. Although the series, popularized in Latin America as Emergencies, was not the first to address the routine of the doctors, it's success - with 23 Emmy awards - has catapulted it historically as a reference production.
 
