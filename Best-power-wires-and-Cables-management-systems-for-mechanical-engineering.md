@@ -28,7 +28,7 @@ Apart from our customized cable systems solutions, we also provide consulting se
 
 **Hybrid round data cables for industrial inkjet printers**
 
-This application requires designing a **[data cable](https://www.netfloorusa.com/)** as thin as possible. Other additional requirements of the product are extreme flexibility, resistance to aggressive media and high mechanical loads. A constant transmission of signals without interference is also essential.
+This application requires designing a **[data cable](www.netfloorusa.com/)** as thin as possible. Other additional requirements of the product are extreme flexibility, resistance to aggressive media and high mechanical loads. A constant transmission of signals without interference is also essential.
 
 **Netfloor** has designed a hybrid cable with the smallest possible outside diameter and optimized EMC shielding. This hybrid cable provides complex functions of supply and control to the print head. The solution is flexible, resistant to mechanical loading, and is very durable thanks to its good stability against aggressive media. With this cable, we will increase the useful life of your product and save costs.
 
