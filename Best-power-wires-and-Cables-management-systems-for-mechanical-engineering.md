@@ -1,4 +1,4 @@
-In modern machines implies high requirements on the **[power wires](https://www.netfloorusa.com/)** and cables systems used. As a comprehensive provider of special wire and complete cable system solutions, we offer flexible and customer-specific solutions in the following areas of application:
+In modern machines implies high requirements on the **[power wires](www.netfloorusa.com/)** and cables systems used. As a comprehensive provider of special wire and complete cable system solutions, we offer flexible and customer-specific solutions in the following areas of application:
 
 •	food processing and packaging machines
 
