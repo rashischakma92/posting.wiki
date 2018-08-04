@@ -8,6 +8,7 @@ There are many pages where it is possible to find the products that you like the
 It is possible to compare the price of a product in several online pharmacies, but we must think about the promotional actions of these pharmacies since some often launch promotional actions. In this sense, we can see this type of actions at Christmas, kings or depend on the season ns, case of solar protections in summer. It is best to follow the activity of the online pharmacy and if it is active in social networks you will expect more promotions from them.
 
 **The professionals**
+
 Fundamental is that there are health professionals behind the screen, a way to avoid scammers or people who are not properly qualified and who only want to sell their products.
 It is best to choose a pharmacy in which pharmacy assistants answer questions and give personalized advice.
 
