@@ -3,7 +3,9 @@ It's a great thing, in general, except for one obvious issue: Lite Coin transact
 
 ![](https://cfrd8-files.cfr.org/sites/default/files/styles/article_header_l_16x9_600px/public/image/2017/08/RTS18BXU.jpg)
 
-**## So, why cannot the volume of transactions be increased?**
+
+## So, why cannot the volume of transactions be increased?
+
 That's a great question. Initially, the Lite Coin block size limit was 1MB (today it is 2MB). So, why cannot they make a larger number, for example 820,100MB?
 
 The answer to this can be explained by using a heavy traffic metaphor. For example, let's say we have a heavy traffic problem, so we decided to change the speed limit to 200 miles per hour. What will happen? In the first place, there will be a safety problem because at this speed the chances of accidents and injuries increase. However, a potentially bigger problem is that now old and small vehicles will not be eligible for roads, because they cannot move fast enough. So the highway will be full of big people with big strong cars and a regular driver will stay at home or take slower roads to get where they want to be.
