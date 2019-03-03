@@ -37,6 +37,7 @@ Of course, the name itself. The word "Price" is not accidental - the creators ar
 
 ## **2. Advantages / Disadvantages**
 + Larger block size limit (8MB). As a result - more transactions are able to be processed by a cheaper commission.
+
 Lite Coin has many mining pools, so nobody is strong enough and a situation in which a single miner has a 51% majority to govern them is totally impossible.
 
-, on the other hand, is very centralized. Cu,rrently we have 3 mining pools that account for more than 51%. This can be a dangerous situation because the future of the currency depends too much on these three.
+[Lite Coin Price](https://blockchainwhispers.com/litecoin-price), on the another hand, is very centralized. Currently we have 3 mining pools that account for more than 51%. This can be a dangerous situation because the future of the currency depends too much on these three.
