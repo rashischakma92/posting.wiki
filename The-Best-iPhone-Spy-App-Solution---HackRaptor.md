@@ -6,7 +6,7 @@ Just choose an iPhone monitoring app like HackRaptor. After purchasing a subscri
 
 Can I spy on an iPhone with just the number? Yes. HackRaptor is an iPhone tracking app that helps you monitor a phone by just entering the phone number or Apple ID.
 
-**## How to Spy on iPhone Without Them Knowing**
+## **How to Spy on iPhone Without Them Knowing**
 
 If you don’t want them to know that you are monitoring them, you need a spy app for iPhone undetectable solution. Because the app does not appear on their home screen, they won’t know that you have installed spy software for iPhone on their device.
 
