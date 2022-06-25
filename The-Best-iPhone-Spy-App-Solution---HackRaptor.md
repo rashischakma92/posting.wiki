@@ -30,7 +30,7 @@ When it comes to iPhone spy apps, HackRaptor goes the extra mile, arming you wit
 
 Absolutely. Some iPhone spy solutions are visible to the device owner, especially monitoring apps that are sold in the App Store. But not HackRaptor. It works in hidden mode, so they will never know you are using an iPhone tracker to read their chats, see their location, view their email, check their call history, and lots more.
 
-**## Why is HackRaptor Better Than Other iPhone Spy Apps?**
+## **Why is HackRaptor Better Than Other iPhone Spy Apps?**
 
 **1.) It is compatible with all models of iPhone:** This is the only spy app solution that is compatible with all iPhones and also easy to use.
 **2.) Easy install:** HackRaptor offers multiple installation methods and will help you choose one that is most suitable for your needs and target device OS.
